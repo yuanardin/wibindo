@@ -77,4 +77,22 @@ return [
         category: Category::Outlet,
         screenshot: 'tomoro-activities.webp',
     ),
+    new App(
+        slug: 'rustfs',
+        name: 'RustFS',
+        tagline: 'Penyimpanan objek S3-compatible, dibangun dengan Rust.',
+        description: 'Konsol web RustFS untuk mengelola object storage internal yang kompatibel dengan S3. Dibangun dengan Rust untuk mengelola bucket dan objek.',
+        url: 'https://rfs.wibisana.id/rustfs/console/auth/login/',
+        category: Category::Media,
+        screenshot: 'rustfs.webp',
+    ),
+    new App(
+        slug: 'deparcel',
+        name: 'Deparcel',
+        tagline: 'Katalog pita deParcel untuk gift, hampers, dan kebutuhan kemasan.',
+        description: 'Website katalog deParcel Ribbon, pemasok pita untuk kebutuhan bisnis dan kreatif. Menampilkan pita kado, satin, tarik, slinger, dan twist tie, serta informasi pemesanan dan program rebranding.',
+        url: 'https://deparcel.com/',
+        category: Category::Catalog,
+        screenshot: 'deparcel.webp',
+    ),
 ];

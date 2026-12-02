@@ -8,4 +8,5 @@ enum Category: string
     case Assets     = 'Aset & Inventaris';
     case Media      = 'Infrastruktur & Media';
     case Outlet     = 'Operasional Outlet';
+    case Catalog    = 'Katalog Produk';
 }
